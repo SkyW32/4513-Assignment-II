@@ -21,7 +21,7 @@ Modern single-page retail experience built with Vite, React, TypeScript, React R
 ---
 
 ## Project Goals
-- Align every view with the instructor’s PowerPoint sketches: shared header/footer, clear layout hierarchy, responsive hero sections, dashboard, and modal experiences.
+- Align every view with PowerPoint sketches: shared header/footer, clear layout hierarchy, responsive hero sections, dashboard, and modal experiences.
 - Preserve all business logic (context providers, filtering, sorting, cart math) while dramatically improving visual polish and usability.
 - Demonstrate real-world patterns: mobile-first responsive nav, context-based authentication, data-driven dashboards, and toast-based UX feedback.
 
@@ -185,8 +185,5 @@ npm run preview   # optional: serves the production bundle locally
 
 ## Credits
 - **Dataset**: Ryan Connolly’s public clothing dataset.
-- **Photography**: Curated Unsplash editorials and street-style imagery.
 - **Developer**: Skylar W — front-end build, UX polish, and coursework delivery.
 - **Tooling**: Vite, React, TypeScript, Tailwind, MUI, Recharts, react-hot-toast, lucide-react.
-
-Feel free to adapt this repository for future COMP 4513 cohorts or as a starting point for more advanced commerce prototypes. Contributions and feedback are welcome via pull requests or GitHub issues.
